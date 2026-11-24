@@ -1,0 +1,23 @@
+# Model settings used in notebooks 3 and 4 (selected with the grid search in notebook 2).
+
+CatBoostClassifier:
+    objective: CrossEntropy
+    eval_metric: AUC
+    n_estimators: 200
+    learning_rate: 0.1
+    max_depth: 3
+    random_state: 0
+    verbose: False
+
+TMClassifier:
+    number_of_clauses: 250
+    T: 35
+    s: 3
+    boost_true_positive_feedback: 50
+    weighted_clauses: False
+    confidence_driven_updating: True
+    clause_drop_p: 0.01
+
+TM_EPOCHS: 5
+
+# Logistic Regression (statsmodels Logit) has no hyperparameters.

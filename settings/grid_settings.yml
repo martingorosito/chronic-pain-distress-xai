@@ -1,0 +1,18 @@
+# Hyperparameter grids (example grids that include the values in settings/models.yml).
+# Every combination is evaluated with stratified 5-fold cross-validation (AUC).
+
+CatBoostClassifier:
+    n_estimators: [200, 500]
+    learning_rate: [0.01, 0.1]
+    max_depth: [3, 6]
+
+TMClassifier:
+    number_of_clauses: [100, 250]
+    T: [20, 35]
+    s: [3, 5]
+    boost_true_positive_feedback: [10, 50]
+    weighted_clauses: [False]
+    confidence_driven_updating: [True]
+    clause_drop_p: [0.01]
+
+TM_EPOCHS: 5
