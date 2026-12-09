@@ -1,5 +1,7 @@
 # Chronic pain, psychological distress and their co-occurrence: machine learning and explainable AI
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020321.svg)](https://doi.org/10.5281/zenodo.25020321)
+
 Code accompanying the paper:
 
 > Gorosito, M. A., Haugerud, H., Berg, B., Yazidi, A., Øiestad, B. E., Sivertsen, B., Grotle, M., &
@@ -95,3 +97,6 @@ MIT (see `LICENSE`).
 ## Citation
 
 If you use this code, please cite the paper above.
+
+
+The code itself is archived on Zenodo: [10.5281/zenodo.25020321](https://doi.org/10.5281/zenodo.25020321) (all versions).
