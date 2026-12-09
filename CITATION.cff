@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Chronic pain, psychological distress, and their co-occurrence in Norwegian young adults: Insights from machine learning and explainable AI"
+type: software
+authors:
+  - family-names: "Gorosito"
+    given-names: "Martin A."
+    orcid: "https://orcid.org/0009-0000-1613-7253"
+repository-code: "https://github.com/martingorosito/chronic-pain-distress-xai"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Chronic pain, psychological distress, and their co-occurrence in Norwegian young adults: Insights from machine learning and explainable AI"
+  authors:
+    - family-names: "Gorosito"
+      given-names: "Martin A."
+      orcid: "https://orcid.org/0009-0000-1613-7253"
+    - family-names: "Haugerud"
+      given-names: "Hårek"
+    - family-names: "Berg"
+      given-names: "Bjørnar"
+    - family-names: "Yazidi"
+      given-names: "Anis"
+    - family-names: "Øiestad"
+      given-names: "Britt Elin"
+    - family-names: "Sivertsen"
+      given-names: "Børge"
+    - family-names: "Grotle"
+      given-names: "Margreth"
+    - family-names: "Rønn Richardsen"
+      given-names: "Kåre"
+  journal: "International Journal of Medical Informatics"
+  volume: 205
+  start: "106108"
+  year: 2026
+  doi: "10.1016/j.ijmedinf.2025.106108"
