@@ -1,6 +1,6 @@
 # Chronic pain, psychological distress and their co-occurrence: machine learning and explainable AI
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020321.svg)](https://doi.org/10.5281/zenodo.25020321)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020321.svg)](https://doi.org/10.5281/zenodo.25020321) [![tests](https://github.com/martingorosito/chronic-pain-distress-xai/actions/workflows/tests.yml/badge.svg)](https://github.com/martingorosito/chronic-pain-distress-xai/actions/workflows/tests.yml)
 
 Code accompanying the paper:
 
