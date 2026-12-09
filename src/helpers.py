@@ -301,7 +301,10 @@ def plot_meta_forest(by_region, pooled, metrics, labels, title):
     for ax, metric, label in zip(np.atleast_1d(axes), metrics, labels):
         est = by_region[metric].values
         low, high = by_region[f'{metric}_ci_low'].values, by_region[f'{metric}_ci_high'].values
-        ax.errorbar(est, ypos, xerr=[est - low, high - est], fmt='s', color='k', ecolor='grey', capsize=3)
+        # A percentile bootstrap CI need not contain the full-sample estimate (small regions,
+        # skewed metrics such as MCC), so the error bar lengths are clipped at zero.
+        xerr = [np.clip(est - low, 0, None), np.clip(high - est, 0, None)]
+        ax.errorbar(est, ypos, xerr=xerr, fmt='s', color='k', ecolor='grey', capsize=3)
         p = pooled[metric]
         ax.fill([p['ci_low'], p['pooled'], p['ci_high'], p['pooled']], [0, 0.25, 0, -0.25], color='tab:blue')
         ax.plot([p['pi_low'], p['pi_high']], [0, 0], color='tab:blue', lw=1)
